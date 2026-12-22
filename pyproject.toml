@@ -1,0 +1,11 @@
+[tool.pytest.ini_options]
+pythonpath = ["server"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+src = ["server"]
+extend-exclude = ["legacy"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]

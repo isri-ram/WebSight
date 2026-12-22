@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>WebSight</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+      }
+      body {
+        width: 260px;
+        margin: 0;
+        padding: 16px;
+        font: 15px/1.5 system-ui, sans-serif;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 17px;
+      }
+      p {
+        margin: 0 0 12px;
+      }
+      button {
+        width: 100%;
+        padding: 10px;
+        border: 0;
+        border-radius: 6px;
+        background: #1d4ed8;
+        color: #fff;
+        font: inherit;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      button:disabled {
+        background: #6b7280;
+        cursor: default;
+      }
+      button:focus-visible {
+        outline: 3px solid #f59e0b;
+        outline-offset: 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>WebSight</h1>
+    <p id="status" role="status">Checking…</p>
+    <button id="scan" type="button" disabled>Describe images on this page</button>
+    <script src="popup.js"></script>
+  </body>
+</html>
